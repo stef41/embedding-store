@@ -1,0 +1,1 @@
+{"name":"embedding-store","version":"1.0.0","description":"In-memory vector store with cosine similarity search for embeddings","main":"index.js","keywords":["embeddings","vector","similarity","cosine","search"],"author":"zacbbg","license":"MIT"}
